@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H Chips and Biscuits</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #333; color: white; padding: 1rem; text-align: center; }
+        nav { margin-top: 1rem; }
+        nav a { color: white; margin: 0 1rem; text-decoration: none; }
+        .hero { background-image: url('https://via.placeholder.com/1200x400?text=Delicious+Chips+and+Biscuits'); background-size: cover; height: 400px; display: flex; align-items: center; justify-content: center; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero h1 { font-size: 3rem; }
+        .section { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+        .products { display: flex; flex-wrap: wrap; justify-content: space-around; }
+        .product { background: white; margin: 1rem; padding: 1rem; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); width: 300px; text-align: center; }
+        .product img { width: 100%; height: 200px; object-fit: cover; }
+        form { display: flex; flex-direction: column; max-width: 400px; margin: 0 auto; }
+        input, textarea { margin-bottom: 1rem; padding: 0.5rem; }
+        button { padding: 0.5rem; background-color: #333; color: white; border: none; cursor: pointer; }
+        footer { background-color: #333; color: white; text-align: center; padding: 1rem; }
+        .slider { position: relative; width: 100%; height: 300px; overflow: hidden; }
+        .slides { display: flex; width: 300%; animation: slide 10s infinite; }
+        .slide { width: 33.33%; }
+        .slide img { width: 100%; height: 300px; object-fit: cover; }
+        @keyframes slide { 0% { transform: translateX(0); } 33% { transform: translateX(-100%); } 66% { transform: translateX(-200%); } 100% { transform: translateX(0); } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>H Chips and Biscuits</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div>
+            <h1>Crunch into Flavor!</h1>
+            <p>Discover our irresistible chips and biscuits.</p>
+        </div>
+    </section>
+
+    <section id="products" class="section">
+        <h2>Our Products</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Classic+Chips" alt="Classic Chips">
+                <h3>Classic Potato Chips</h3>
+                <p>Salted and crispy, perfect for snacking.</p>
+                <p>$2.99</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Cheese+Biscuits" alt="Cheese Biscuits">
+                <h3>Cheesy Biscuits</h3>
+                <p>Loaded with cheese flavor in every bite.</p>
+                <p>$3.49</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Spicy+Chips" alt="Spicy Chips">
+                <h3>Spicy Jalapeño Chips</h3>
+                <p>For those who like it hot!</p>
+                <p>$3.99</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>H Chips and Biscuits is dedicated to crafting the finest snacks from premium ingredients. Founded in 2020, we bring joy to snack lovers worldwide with our crunchy delights.</p>
+        <div class="slider">
+            <div class="slides">
+                <div class="slide"><img src="https://via.placeholder.com/400x300?text=Factory+Tour" alt="Factory"></div>
+                <div class="slide"><img src="https://via.placeholder.com/400x300?text=Fresh+Ingredients" alt="Ingredients"></div>
+                <div class="slide"><img src="https://via.placeholder.com/400x300?text=Happy+Customers" alt="Customers"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 H Chips and Biscuits. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple form submission alert (for demo)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message!');
+        });
+    </script>
+</body>
+</html>
